@@ -86,14 +86,13 @@ We are **Smoothies of Glory**. The idea belongs to all five of us.
 
 <table>
   <tr>
-    <td align="center" width="200"><a href="https://github.com/Sairanyx"><img src="https://github.com/Sairanyx.png?size=200" width="90" alt="Eduard Rednic"><br><b>Eduard Rednic</b></a><br>Design, video, pitch and paperwork</td>
-    <td align="center" width="200"><a href="https://github.com/infrainka"><img src="https://github.com/infrainka.png?size=200" width="90" alt="Inka"><br><b>Inka</b></a><br>App development</td>
-    <td align="center" width="200"><a href="https://github.com/gluck243"><img src="https://github.com/gluck243.png?size=200" width="90" alt="Anton"><br><b>Anton</b></a><br>Documentation</td>
-    <td align="center" width="200"><a href="https://github.com/TEBBAI-dev"><img src="https://github.com/TEBBAI-dev.png?size=200" width="90" alt="TEBBAI-dev"><br><b>TEBBAI-dev</b></a><br>Team repository</td>
+    <td align="center" width="170"><a href="https://github.com/Sairanyx"><img src="https://github.com/Sairanyx.png?size=200" width="90" alt="Eduard Rednic"><br><b>Eduard Rednic</b></a><br>Design, video, pitch and deliverables</td>
+    <td align="center" width="170"><a href="https://github.com/infrainka"><img src="https://github.com/infrainka.png?size=200" width="90" alt="Inka"><br><b>Inka</b></a><br>App development</td>
+    <td align="center" width="170"><a href="https://github.com/gluck243"><img src="https://github.com/gluck243.png?size=200" width="90" alt="Anton"><br><b>Anton</b></a><br>Development and documentation</td>
+    <td align="center" width="170"><a href="https://github.com/TEBBAI-dev"><img src="https://github.com/TEBBAI-dev.png?size=200" width="90" alt="TEBBAI-dev"><br><b>TEBBAI-dev</b></a><br>Video and vibes</td>
+    <td align="center" width="170"><img src="pictures/smoothies.jpg" width="90" alt="Delano"><br><b>Delano</b><br>Deliverables and a hand in everything</td>
   </tr>
 </table>
-
-<p align="center"><img src="pictures/smoothies.jpg" alt="Smoothies of Glory team logo" width="220"></p>
 
 ## Run it
 
