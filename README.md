@@ -112,3 +112,7 @@ The original online demo is offline because its Firebase key has expired. This i
 ## Licence
 
 MIT, as in the [original team repository](https://github.com/TEBBAI-dev/saunasense).
+
+---
+
+Part of my portfolio. More projects and my studies: [journey-to-ai-robotics](https://github.com/Sairanyx/journey-to-ai-robotics)
